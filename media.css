@@ -1,0 +1,223 @@
+@media screen and (max-width: 600px) {
+  /* nav */
+  .nav-logo {
+    flex-basis: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .nav-links {
+    flex-basis: 100%;
+    margin-bottom: 10px;
+  }
+  .nav-btn {
+    flex-basis: 100%;
+    margin: 20px 0;
+  }
+  .nav-btn a {
+    margin-left: 40%;
+  }
+
+  /* home */
+
+  .home {
+    width: 100%;
+  }
+  .home .home-card {
+    margin-top: 110px;
+  }
+  .home .home-card .home-title {
+    flex-basis: 100%;
+  }
+  .home .home-card .home-title h1 {
+    font-size: 30px;
+    text-shadow: 2px 2px black;
+  }
+  .home .home-card .home-title .home-des p {
+    font-size: 10px;
+    line-height: 1.5;
+    padding: 15px;
+  }
+  .home .home-card .home-img {
+    display: none;
+  }
+
+
+  /* artical */
+  .artical-card{
+    flex-direction: column;
+  }
+  .articals-left{
+    width: 100%;
+    flex-basis: 100%;
+    display: block;
+  }
+  .articals-right{
+     width: 100%;
+    flex-basis: 100%;
+  }
+
+   /* auther */
+  .auther{
+    flex-direction: column;
+  }
+
+  /* comm */
+  .comm-card{
+    flex-direction: column;
+  }
+  .comm .comm-card .comm-left{
+    flex-basis: 100%;
+    width: 100%;
+  }
+  .comm .comm-card .comm-right{
+    flex-basis: 100%;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  /* footer */
+  .foot{
+    flex-direction: column;
+  }
+  .foot-end{
+    flex-direction: column;
+  }
+  .foot-end1{
+    margin-bottom: 20px;
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width: 1000px) {
+  .nav-logo {
+    flex-basis: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .nav-links {
+    flex-basis: 100%;
+    margin-bottom: 10px;
+  }
+  .nav-btn {
+    flex-basis: 100%;
+    margin: 20px;
+  }
+  .nav-btn a {
+    margin-left: 40%;
+  }
+
+  /* home */
+  .home {
+    width: 100%;
+  }
+  .home .home-card {
+    margin-top: 110px;
+  }
+  .home .home-card .home-title {
+    flex-basis: 100%;
+  }
+  .home .home-card .home-title h1 {
+    font-size: 30px;
+    text-shadow: 2px 2px black;
+  }
+  .home .home-card .home-title .home-des p {
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 15px;
+  }
+  .home .home-card .home-img {
+    margin-top: 35px;
+  }
+  .home .home-card .home-img span {
+    background-color: #e7000b;
+    color: white;
+    position: absolute;
+    top: 20px;
+    right: 60px;
+    padding: 10px;
+    border: 3px solid black;
+    font-weight: bold;
+    box-shadow: 5px 5px black;
+    transform: skewY(15deg);
+  }
+
+  /* artical */
+   .artical-card{
+    flex-direction: column;
+  }
+  .articals-left{
+    width: 100%;
+    flex-basis: 100%;
+    display: block;
+  }
+  .articals-right{
+     width: 100%;
+    flex-basis: 100%;
+  }
+
+
+   /* auther */
+  .auther{
+    flex-direction: column;
+  }
+
+  /* comm */
+  .comm-card{
+    flex-direction: column;
+  }
+
+
+   /* comm */
+  .comm-card{
+    flex-direction: column;
+  }
+  .comm .comm-card .comm-left{
+    flex-basis: 100%;
+    width: 100%;
+  }
+  .comm .comm-card .comm-right{
+    flex-basis: 100%;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .foot{
+    flex-direction: column;
+  }
+  .foot-end{
+    flex-direction: column;
+  }
+  .foot-end1{
+    margin-bottom: 20px;
+  }
+}
+
+@media screen and (min-width: 1000px) and (max-width: 1200px) {
+  .nav-logo {
+    flex-basis: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .nav-links {
+    flex-basis: 100%;
+    margin-bottom: 10px;
+  }
+  .nav-btn {
+    flex-basis: 100%;
+    margin: 20px;
+  }
+  .nav-btn a {
+    margin-left: 40%;
+  }
+
+  /* home */
+
+  .home .home-card {
+    margin-top: 110px;
+  }
+
+
+  /* artical */
+  .articals-left{
+    margin-right: 20px;
+  }
+}
